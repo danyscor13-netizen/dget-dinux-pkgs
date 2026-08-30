@@ -1,0 +1,3 @@
+NAME=hello
+DESC=hello world!
+FILE=hello.dpkg
